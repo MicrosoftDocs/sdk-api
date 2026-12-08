@@ -64,7 +64,7 @@ Size, in bytes, of the <b>ACMFILTERTAGDETAILS</b> structure. This member must be
 
 ### -field dwFilterTagIndex
 
-Index of the filter tag to retrieve details for. The index ranges from zero to one less than the number of filter tags supported by an ACM driver. The number of filter tags supported by a driver is contained in the [ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure. The <b>dwFilterTagIndex</b> member is used only when querying filter tag details about a driver by index; otherwise, this member should be zero.
+Index of the filter tag to retrieve details for. The index ranges from zero to one less than the number of filter tags supported by an ACM driver. The number of filter tags supported by a driver is contained in the [ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure. The <b>dwFilterTagIndex</b> member is used only when querying filter tag details about a driver by index; otherwise, this member should be zero.
 
 ### -field dwFilterTag
 
@@ -76,7 +76,7 @@ Largest total size, in bytes, of a waveform-audio filter of the <b>dwFilterTag</
 
 ### -field fdwSupport
 
-Driver-support flags specific to the filter tag. These flags are identical to the [ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure. This member can be a combination of the following values and identifies which operations the driver supports with the filter tag:
+Driver-support flags specific to the filter tag. These flags are identical to the [ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure. This member can be a combination of the following values and identifies which operations the driver supports with the filter tag:
 
 <table>
 <tr>
@@ -145,7 +145,7 @@ String that describes the <b>dwFilterTag</b> type. This string is always returne
 
 ## -see-also
 
-[ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md)
+[ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md)
 
 
 

@@ -62,7 +62,7 @@ Handle to the ACM driver identifier.
 
 ### -param paftd
 
-Pointer to an [ACMFILTERTAGDETAILS](./nf-msacm-acmfiltertagdetails.md) structure that contains the enumerated filter tag details.
+Pointer to an [ACMFILTERTAGDETAILS](./ns-msacm-acmfiltertagdetails.md) structure that contains the enumerated filter tag details.
 
 ### -param dwInstance
 
@@ -70,7 +70,7 @@ Application-defined value specified in <a href="/windows/desktop/api/msacm/nf-ms
 
 ### -param fdwSupport
 
-Driver-support flags specific to the driver identifier [ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values and identifies which operations the driver supports with the filter tag.
+Driver-support flags specific to the driver identifier [ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values and identifies which operations the driver supports with the filter tag.
 
 <table>
 <tr>

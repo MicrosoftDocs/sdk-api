@@ -121,7 +121,7 @@ Pointer to a hook function that processes messages intended for the dialog box. 
 
 ### -field lCustData
 
-Application-defined data that the library passes to the hook function pointed to by the [OLEUICHANGEICON](./nf-oledlg-oleuichangeicona.md) structure in the <i>lParam</i> parameter of the WM_INITDIALOG message; this pointer can be used to retrieve the <b>lCustData</b> member.
+Application-defined data that the library passes to the hook function pointed to by the [OLEUICHANGEICON](./ns-oledlg-oleuichangeiconw.md) structure in the <i>lParam</i> parameter of the WM_INITDIALOG message; this pointer can be used to retrieve the <b>lCustData</b> member.
 
 ### -field hInstance
 

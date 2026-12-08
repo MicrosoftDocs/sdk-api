@@ -82,7 +82,7 @@ Flags for getting the details. The following values are defined.
 </tr>
 <tr>
 <td>ACM_FILTERTAGDETAILSF_INDEX</td>
-[ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure for an ACM driver. An application must specify a driver handle for <i>had</i> when retrieving filter tag details with this flag.</td>
+[ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure for an ACM driver. An application must specify a driver handle for <i>had</i> when retrieving filter tag details with this flag.</td>
 </tr>
 <tr>
 <td>ACM_FILTERTAGDETAILSF_LARGESTSIZE</td>

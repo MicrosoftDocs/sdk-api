@@ -62,7 +62,7 @@ Handle to the ACM driver identifier.
 
 ### -param paftd
 
-Pointer to an [ACMFORMATTAGDETAILS](./nf-msacm-acmformattagdetails.md) structure that contains the enumerated format tag details.
+Pointer to an [ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md) structure that contains the enumerated format tag details.
 
 ### -param dwInstance
 
@@ -70,7 +70,7 @@ Application-defined value specified in the <a href="/windows/desktop/api/msacm/n
 
 ### -param fdwSupport
 
-Driver-support flags specific to the format tag. These flags are identical to the [ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values and indicates which operations the driver supports with the format tag.
+Driver-support flags specific to the format tag. These flags are identical to the [ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values and indicates which operations the driver supports with the format tag.
 
 <table>
 <tr>

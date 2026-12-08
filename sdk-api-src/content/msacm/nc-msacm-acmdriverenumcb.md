@@ -64,7 +64,7 @@ Application-defined value specified in <a href="/windows/desktop/api/msacm/nf-ms
 
 ### -param fdwSupport
 
-Driver-support flags specific to the driver specified by [ACMDRIVERDETAILS](./nf-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values.
+Driver-support flags specific to the driver specified by [ACMDRIVERDETAILS](./ns-msacm-acmdriverdetails.md) structure. This parameter can be a combination of the following values.
 
 <table>
 <tr>
