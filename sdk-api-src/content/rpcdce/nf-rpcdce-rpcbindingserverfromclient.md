@@ -134,7 +134,7 @@ The following protocol sequences support
 <a href="/windows/desktop/Midl/ncadg-ip-udp">ncadg_ip_udp</a>
 </li>
 <li>
-<a href="https://msdn.microsoft.com/">ncadg_ipx</a>
+<a href="/windows/win32/midl/ncadg-ipx">ncadg_ipx</a>
 </li>
 <li>
 <a href="/windows/desktop/Midl/ncacn-ip-tcp">ncacn_ip_tcp</a>
@@ -144,7 +144,7 @@ The following protocol sequences support
 <li>
 <a href="/windows/desktop/Midl/ncacn-np">ncacn_np</a> (effective with Windows 2000)</li>
 <li>
-<a href="https://msdn.microsoft.com/">ncacn_http</a>
+<a href="/windows/win32/midl/ncacn-http">ncacn_http</a>
 </li>
 <li>ncalrpc</li>
 </ul>
@@ -156,7 +156,7 @@ Calling
 <ul>
 <li>The server handle is a partially-bound handle. It contains a network address for the calling client, but lacks an endpoint.</li>
 <li>The server handle contains the same object 
-<a href="https://msdn.microsoft.com/">UUID</a> used by the calling client. This can be the nil UUID. For more information on how a client specifies an object UUID for a call, see 
+<a href="/windows/win32/rpc/rpcdce/ns-rpcdce-uuid">UUID</a> used by the calling client. This can be the nil UUID. For more information on how a client specifies an object UUID for a call, see 
 <a href="/windows/desktop/api/rpcdce/nf-rpcdce-rpcbindingsetobject">RpcBindingsetObject</a>, 
 <a href="/windows/desktop/api/rpcnsi/nf-rpcnsi-rpcnsbindingimportbegina">RpcNsBindingImportBegin</a>, 
 <a href="/windows/desktop/api/rpcnsi/nf-rpcnsi-rpcnsbindinglookupbegina">RpcNsBindingLookupBegin</a>, and 

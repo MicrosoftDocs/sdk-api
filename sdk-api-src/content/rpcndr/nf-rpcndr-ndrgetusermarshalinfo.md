@@ -128,4 +128,4 @@ For a full listing of the information returned by
 
 
 
-<a href="https://msdn.microsoft.com/">wire_marshal</a>
+<a href="/windows/win32/midl/wire-marshal">wire_marshal</a>

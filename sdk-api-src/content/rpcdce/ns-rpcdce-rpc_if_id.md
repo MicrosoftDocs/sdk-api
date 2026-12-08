@@ -60,7 +60,7 @@ The
 ### -field Uuid
 
 Specifies the interface 
-<a href="https://msdn.microsoft.com/">UUID</a>.
+<a href="/windows/win32/rpc/rpcdce/ns-rpcdce-uuid">UUID</a>.
 
 ### -field VersMajor
 

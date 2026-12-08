@@ -123,4 +123,4 @@ Note that the handle of the thread calling
 
 
 
-<a href="https://msdn.microsoft.com/">midl_user_allocate</a>
+<a href="/windows/win32/rpc/the-midl-user-allocate-function">midl_user_allocate</a>
