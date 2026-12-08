@@ -53,4 +53,4 @@ You can obtain an **ID3D12ProtectedResourceSession** by calling [ID3D12Device4::
 
 ## -see-also
 
-* [ID3D12ProtectedSession]()
+* [ID3D12ProtectedSession](./nn-d3d12-id3d12protectedsession.md)

@@ -52,7 +52,7 @@ api_name:
 
 The 
 <b>ExtractFiles</b> method extracts the embedded .cab file from a module and then writes those files to the destination directory. For more information, see  the 
-[ExtractFiles]() method of the 
+[ExtractFiles](/windows/win32/msi/merge-extractfiles) method of the 
 <a href="/windows/desktop/Msi/merge-object">Merge</a> object.  
 
 <b>IMsmMerge2::ExtractFiles</b>    Mergemod.dll version 2.0 or later.<div> </div><b>IMsmMerge::ExtractFiles</b>      All Mergemod.dll versions.

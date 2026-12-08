@@ -48,11 +48,11 @@ The data size of the provided picture control subregions layout structure.
 
 ### -field pSlicesPartition_H264
 
-A [D3D12_VIDEO_ENCODER_PICTURE_CONTROL_SUBREGIONS_LAYOUT_DATA_SLICES]() Defines subregions as slices for H.264 encoding.
+A [D3D12_VIDEO_ENCODER_PICTURE_CONTROL_SUBREGIONS_LAYOUT_DATA_SLICES](./ns-d3d12video-d3d12_video_encoder_picture_control_subregions_layout_data_slices.md) Defines subregions as slices for H.264 encoding.
 
 ### -field pSlicesPartition_HEVC
 
-A [D3D12_VIDEO_ENCODER_PICTURE_CONTROL_SUBREGIONS_LAYOUT_DATA_SLICES]() Defines subregions as slices for HEVC encoding.
+A [D3D12_VIDEO_ENCODER_PICTURE_CONTROL_SUBREGIONS_LAYOUT_DATA_SLICES](./ns-d3d12video-d3d12_video_encoder_picture_control_subregions_layout_data_slices.md) Defines subregions as slices for HEVC encoding.
 
 ## -remarks
 
