@@ -58,7 +58,7 @@ Invokes the standard <b>Change Icon</b> dialog box, which allows the user to sel
 
 ### -param unnamedParam1 [in]
 
- Pointer to the In/Out [OLEUICHANGEICON](./nf-oledlg-oleuichangeicona.md) structure for this dialog box.
+ Pointer to the In/Out [OLEUICHANGEICON](./ns-oledlg-oleuichangeiconw.md) structure for this dialog box.
 
 ## -returns
 
@@ -389,7 +389,7 @@ The <i>szIconExe</i> value was invalid.
 
 ## -remarks
 
-[OLEUICHANGEICON](./nf-oledlg-oleuichangeicona.md) structure.
+[OLEUICHANGEICON](./ns-oledlg-oleuichangeiconw.md) structure.
 
 
 
@@ -401,4 +401,4 @@ The <i>szIconExe</i> value was invalid.
 
 ## -see-also
 
-[OLEUICHANGEICON](./nf-oledlg-oleuichangeicona.md)
+[OLEUICHANGEICON](./ns-oledlg-oleuichangeiconw.md)

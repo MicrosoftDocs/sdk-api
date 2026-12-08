@@ -151,11 +151,11 @@ Pointer to a string to be placed in the title bar of the dialog box. If this mem
 
 ### -field szFilterTag
 
-Buffer containing a null-terminated string describing the filter tag of the filter selection when the [ACMFILTERTAGDETAILS](./nf-msacm-acmfiltertagdetails.md) structure returned by <a href="/windows/desktop/api/msacm/nf-msacm-acmfiltertagdetails">acmFilterTagDetails</a>. If the user cancels the dialog box, this member will contain a null-terminated string.
+Buffer containing a null-terminated string describing the filter tag of the filter selection when the [ACMFILTERTAGDETAILS](./ns-msacm-acmfiltertagdetails.md) structure returned by <a href="/windows/desktop/api/msacm/nf-msacm-acmfiltertagdetails">acmFilterTagDetails</a>. If the user cancels the dialog box, this member will contain a null-terminated string.
 
 ### -field szFilter
 
-Buffer containing a null-terminated string describing the filter attributes of the filter selection when the [ACMFILTERDETAILS](./nf-msacm-acmfilterdetails.md) structure returned by <a href="/windows/desktop/api/msacm/nf-msacm-acmfilterdetails">acmFilterDetails</a>. If the user cancels the dialog box, this member will contain a null-terminated string.
+Buffer containing a null-terminated string describing the filter attributes of the filter selection when the [ACMFILTERDETAILS](./ns-msacm-acmfilterdetails.md) structure returned by <a href="/windows/desktop/api/msacm/nf-msacm-acmfilterdetails">acmFilterDetails</a>. If the user cancels the dialog box, this member will contain a null-terminated string.
 
 ### -field pszName
 
@@ -210,11 +210,11 @@ Pointer to a callback function that processes messages intended for the dialog b
 
 ## -see-also
 
-[ACMFILTERDETAILS](./nf-msacm-acmfilterdetails.md)
+[ACMFILTERDETAILS](./ns-msacm-acmfilterdetails.md)
 
 
 
-[ACMFILTERTAGDETAILS](./nf-msacm-acmfiltertagdetails.md)
+[ACMFILTERTAGDETAILS](./ns-msacm-acmfiltertagdetails.md)
 
 
 

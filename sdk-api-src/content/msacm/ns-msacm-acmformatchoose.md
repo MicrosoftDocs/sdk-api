@@ -151,11 +151,11 @@ Pointer to a string to be placed in the title bar of the dialog box. If this mem
 
 ### -field szFormatTag
 
-Buffer containing a null-terminated string describing the format tag of the format selection when the [ACMFORMATTAGDETAILS](./nf-msacm-acmformattagdetails.md) structure returned by the <a href="/windows/desktop/api/msacm/nf-msacm-acmformattagdetails">acmFormatTagDetails</a> function. If the user cancels the dialog box, this member will contain a null-terminated string.
+Buffer containing a null-terminated string describing the format tag of the format selection when the [ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md) structure returned by the <a href="/windows/desktop/api/msacm/nf-msacm-acmformattagdetails">acmFormatTagDetails</a> function. If the user cancels the dialog box, this member will contain a null-terminated string.
 
 ### -field szFormat
 
-Buffer containing a null-terminated string describing the format attributes of the format selection when the [ACMFORMATDETAILS](./nf-msacm-acmformatdetails.md) structure returned by the <a href="/windows/desktop/api/msacm/nf-msacm-acmformatdetails">acmFormatDetails</a> function. If the user cancels the dialog box, this member will contain a null-terminated string.
+Buffer containing a null-terminated string describing the format attributes of the format selection when the [ACMFORMATDETAILS](./ns-msacm-acmformatdetails.md) structure returned by the <a href="/windows/desktop/api/msacm/nf-msacm-acmformatdetails">acmFormatDetails</a> function. If the user cancels the dialog box, this member will contain a null-terminated string.
 
 ### -field pszName
 
@@ -288,11 +288,11 @@ Pointer to a callback function that processes messages intended for the dialog b
 
 ## -see-also
 
-[ACMFORMATDETAILS](./nf-msacm-acmformatdetails.md)
+[ACMFORMATDETAILS](./ns-msacm-acmformatdetails.md)
 
 
 
-[ACMFORMATTAGDETAILS](./nf-msacm-acmformattagdetails.md)
+[ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md)
 
 
 
