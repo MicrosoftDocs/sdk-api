@@ -63,7 +63,7 @@ Handle to the ACM driver to query for waveform-audio format tag details. If this
 
 ### -param paftd
 
-Pointer to the [ACMFORMATTAGDETAILS]() structure that is to receive the format tag details.
+Pointer to the [ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md) structure that is to receive the format tag details.
 
 ### -param fdwDetails
 
@@ -78,7 +78,7 @@ Flags for getting the details. The following values are defined.
 </tr>
 <tr>
 <td>ACM_FORMATTAGDETAILSF_FORMATTAG</td>
-[ACMFORMATTAGDETAILS]() structure. The format tag details will be returned in the structure pointed to by <i>paftd</i>. If an application specifies an ACM driver handle for <i>had</i>, details on the format tag will be returned for that driver. If an application specifies <b>NULL</b> for <i>had</i>, the ACM finds the first acceptable driver to return the details.</td>
+[ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md) structure. The format tag details will be returned in the structure pointed to by <i>paftd</i>. If an application specifies an ACM driver handle for <i>had</i>, details on the format tag will be returned for that driver. If an application specifies <b>NULL</b> for <i>had</i>, the ACM finds the first acceptable driver to return the details.</td>
 </tr>
 <tr>
 <td>ACM_FORMATTAGDETAILSF_INDEX</td>
@@ -86,7 +86,7 @@ Flags for getting the details. The following values are defined.
 </tr>
 <tr>
 <td>ACM_FORMATTAGDETAILSF_LARGESTSIZE</td>
-[ACMFORMATTAGDETAILS]() structure must either be WAVE_FORMAT_UNKNOWN or the format tag to find the largest size for. If an application specifies an ACM driver handle for <i>had</i>, details on the largest format tag will be returned for that driver. If an application specifies <b>NULL</b> for <i>had</i>, the ACM finds an acceptable driver with the largest format tag requested to return the details.</td>
+[ACMFORMATTAGDETAILS](./ns-msacm-acmformattagdetails.md) structure must either be WAVE_FORMAT_UNKNOWN or the format tag to find the largest size for. If an application specifies an ACM driver handle for <i>had</i>, details on the largest format tag will be returned for that driver. If an application specifies <b>NULL</b> for <i>had</i>, the ACM finds an acceptable driver with the largest format tag requested to return the details.</td>
 </tr>
 </table>
 

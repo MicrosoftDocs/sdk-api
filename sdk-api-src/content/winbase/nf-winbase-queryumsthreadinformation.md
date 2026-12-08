@@ -135,7 +135,3 @@ The underlying structures for UMS worker threads are managed by the system. Info
 ## -see-also
 
 <a href="/windows/desktop/api/winbase/nf-winbase-setumsthreadinformation">SetUmsThreadInformation</a>
-
-
-
-<a href="">UMS_THREAD_INFO_CLASS</a>

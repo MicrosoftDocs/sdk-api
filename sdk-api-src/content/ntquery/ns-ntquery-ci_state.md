@@ -125,7 +125,7 @@ When using this structure, all members are output values. The <b>cbStruct</b> me
 
 ## -see-also
 
-[CIState]()
+[CIState](./nf-ntquery-cistate.md)
 
 
 

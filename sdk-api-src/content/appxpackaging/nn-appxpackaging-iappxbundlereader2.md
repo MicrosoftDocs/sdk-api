@@ -38,7 +38,7 @@ helpviewer_keywords:
 
 ## -description
 
-Provides the ability to retrieve an instance of [IAppxPackageReader]() for reading bundle packages.
+Provides the ability to retrieve an instance of [IAppxPackageReader](./nn-appxpackaging-iappxpackagereader.md) for reading bundle packages.
 
 ## -remarks
 
