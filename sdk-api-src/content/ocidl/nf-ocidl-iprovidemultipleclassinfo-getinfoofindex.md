@@ -115,7 +115,7 @@ Indicates a request for <i>piidSource</i> information.
 
 ### -param pptiCoClass [out]
 
-The <a href="https://msdn.microsoft.com/">coclass</a> type information for the requested contributor. See <a href="/previous-versions/windows/desktop/api/oaidl/nn-oaidl-itypeinfo">ITypeInfo</a>.
+The <a href="/windows/win32/midl/coclass">coclass</a> type information for the requested contributor. See <a href="/previous-versions/windows/desktop/api/oaidl/nn-oaidl-itypeinfo">ITypeInfo</a>.
 
 ### -param pdwTIFlags [out]
 

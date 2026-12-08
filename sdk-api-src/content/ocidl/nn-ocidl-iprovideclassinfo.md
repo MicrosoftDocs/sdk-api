@@ -58,4 +58,4 @@ The <b>IProvideClassInfo</b> interface inherits from the <a href="/windows/deskt
 
 ## -see-also
 
-<a href="https://msdn.microsoft.com/">coclass</a>
+<a href="/windows/win32/midl/coclass">coclass</a>

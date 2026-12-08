@@ -50,7 +50,7 @@ api_name:
 
 ## -description
 
-Retrieves a pointer to the <a href="/previous-versions/windows/desktop/api/oaidl/nn-oaidl-itypeinfo">ITypeInfo</a> interface for the object's type information. The type information for an object corresponds to the object's <a href="https://msdn.microsoft.com/">coclass</a> entry in a type library.
+Retrieves a pointer to the <a href="/previous-versions/windows/desktop/api/oaidl/nn-oaidl-itypeinfo">ITypeInfo</a> interface for the object's type information. The type information for an object corresponds to the object's <a href="/windows/win32/midl/coclass">coclass</a> entry in a type library.
 
 ## -parameters
 
