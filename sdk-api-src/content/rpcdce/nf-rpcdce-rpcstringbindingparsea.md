@@ -66,7 +66,7 @@ Pointer to a <b>null</b>-terminated string representation of a binding.
 ### -param ObjUuid
 
 Returns a pointer to a pointer to a <b>null</b>-terminated string representation of an object 
-<a href="https://msdn.microsoft.com/">UUID</a>. 
+<a href="/windows/win32/rpc/rpcdce/ns-rpcdce-uuid">UUID</a>. 
 
 
 

@@ -149,7 +149,7 @@ For each protocol sequence registered by a server, the RPC run-time library crea
 <a href="/windows/desktop/Midl/ncacn-at-dsp">ncacn_at_dsp</a>
 </li>
 <li>
-<a href="https://msdn.microsoft.com/">ncacn_http</a>
+<a href="/windows/win32/midl/ncacn-http">ncacn_http</a>
 </li>
 </ul>
 </div>

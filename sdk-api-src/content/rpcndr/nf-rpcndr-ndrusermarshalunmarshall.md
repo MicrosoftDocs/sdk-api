@@ -95,4 +95,4 @@ Returns <b>NULL</b> upon success. Returns one of the following exception codes u
 
 
 
-<a href="https://msdn.microsoft.com/">wire_marshal</a>
+<a href="/windows/win32/midl/wire-marshal">wire_marshal</a>

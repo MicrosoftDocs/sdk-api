@@ -117,7 +117,7 @@ The RPC run-time library allocates memory for the string returned in the <i>Stri
 <a href="/windows/desktop/api/rpcdce/nf-rpcdce-rpcstringfree">RpcStringFree</a> function to deallocate that memory.
 
 If the binding handle in the <i>Binding</i> parameter contained a nil object 
-<a href="https://msdn.microsoft.com/">UUID</a>, the object UUID field is not included in the returned string.
+<a href="/windows/win32/rpc/rpcdce/ns-rpcdce-uuid">UUID</a>, the object UUID field is not included in the returned string.
 
 To parse the returned <i>StringBinding</i> parameter, call the 
 <a href="/windows/desktop/api/rpcdce/nf-rpcdce-rpcstringbindingparse">RpcStringBindingParse</a> function.

@@ -62,7 +62,7 @@ For a nonobject RPC interface on the server-side, it points to an RPC server int
 
 ### -field pfnAllocate
 
-Memory allocation function to be used by the stub. Set to <a href="https://msdn.microsoft.com/">midl_user_allocate</a> for nonobject interface and <a href="/windows/desktop/api/rpcndr/nf-rpcndr-ndroleallocate"> NdrOleAllocate</a> for object interface.
+Memory allocation function to be used by the stub. Set to <a href="/windows/win32/rpc/the-midl-user-allocate-function">midl_user_allocate</a> for nonobject interface and <a href="/windows/desktop/api/rpcndr/nf-rpcndr-ndroleallocate"> NdrOleAllocate</a> for object interface.
 
 ### -field pfnFree
 
@@ -98,7 +98,7 @@ Array of function pointers to expression evaluator functions used to evaluate MI
 
 ### -field aXmitQuintuple
 
-Array of an array of function pointers for user-defined <a href="/windows/desktop/Midl/transmit-as">transmit_as</a> and <a href="https://msdn.microsoft.com/">represent_as</a>  types.
+Array of an array of function pointers for user-defined <a href="/windows/desktop/Midl/transmit-as">transmit_as</a> and <a href="/windows/win32/midl/represent-as">represent_as</a>  types.
 
 ### -field pFormatTypes
 
@@ -122,7 +122,7 @@ Version of the MIDL compiler used to compile the .idl file.
 
 ### -field CommFaultOffsets
 
-Array of stack offsets for parameters with <a href="/windows/desktop/Midl/comm-status">comm_status</a> or <a href="https://msdn.microsoft.com/">fault_status</a> attributes.
+Array of stack offsets for parameters with <a href="/windows/desktop/Midl/comm-status">comm_status</a> or <a href="/windows/win32/midl/fault-status">fault_status</a> attributes.
 
 ### -field aUserMarshalQuadruple
 

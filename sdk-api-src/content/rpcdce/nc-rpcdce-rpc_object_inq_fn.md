@@ -58,7 +58,7 @@ The
 ### -param ObjectUuid
 
 Pointer to the variable that specifies the object 
-<a href="https://msdn.microsoft.com/">UUID</a> that is to be mapped to a type UUID.
+<a href="/windows/win32/rpc/rpcdce/ns-rpcdce-uuid">UUID</a> that is to be mapped to a type UUID.
 
 ### -param TypeUuid
 

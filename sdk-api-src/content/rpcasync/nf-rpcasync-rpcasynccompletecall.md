@@ -143,7 +143,7 @@ Server: <i>Reply</i> points to a buffer that contains the return value that need
 
 Any <a href="/windows/desktop/Midl/out-idl">[out]</a> parameters, including 
 				<a href="/windows/desktop/Midl/comm-status">[comm_status]</a> and 
-				<a href="https://msdn.microsoft.com/">[fault_status]</a> parameters, are only valid if the return value of 
+				<a href="/windows/win32/midl/fault-status">[fault_status]</a> parameters, are only valid if the return value of 
 <b>RpcAsyncCompleteCall</b> is RPC_S_OK.
 
 ## -see-also
