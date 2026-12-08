@@ -46,11 +46,11 @@ dev_langs:
 
 Contains read/write configuration settings for the controller.
 
-The host software sets the following fields to valid values prior to enabling the controller by setting the [Enable **EN**](#field-dummystructname.en) field value to `1`:
+The host software sets the following fields to valid values prior to enabling the controller by setting the [Enable **EN**](#members) field value to `1`:
 
-- [Arbitration Mechanism **AMS**](#field-dummystructname.ams)
-- [Memory Page Size **MPS**](#field-dummystructname.mps)
-- [Command Set **CSS**](#field-Sdummystructname.css)
+- [Arbitration Mechanism **AMS**](#members)
+- [Memory Page Size **MPS**](#members)
+- [Command Set **CSS**](#members)
 
 This structure is used in the Controller Capabilities (**CC**) field of the [NVME_CONTROLLER_REGISTERS](../nvme/ns-nvme-nvme_controller_registers.md) structure.
 
