@@ -394,7 +394,7 @@ Command DWord 15 data fields for the Security Send command.
 
 ### -field u.SECURITYRECEIVE
 
-A structure containing parameters for the Security Receive Command. An Admin command that transfers the status and data result of one or more [Security Send](#-field-u.securitysend) commands that were previously submitted to the controller.
+A structure containing parameters for the Security Receive Command. An Admin command that transfers the status and data result of one or more [Security Send](#members) commands that were previously submitted to the controller.
 
 The Security Receive command uses PRP Entry 1 (**PRP1**), PRP Entry 2 (**PRP2**), Command Dword 10 (**CDW10**), and Command Dword 11 (**CDW11**) fields. All other command specific fields are reserved.
 
