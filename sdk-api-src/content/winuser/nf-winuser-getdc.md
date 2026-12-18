@@ -71,6 +71,8 @@ If the function succeeds, the return value is a handle to the DC for the specifi
 
 If the function fails, the return value is <b>NULL</b>.
 
+To get extended error information, call <a href="/windows/win32/api/errhandlingapi/nf-errhandlingapi-getlasterror">GetLastError</a>.
+
 ## -remarks
 
 The <b>GetDC</b> function retrieves a common, class, or private DC depending on the class style of the specified window. For class and private DCs, <b>GetDC</b> leaves the previously assigned attributes unchanged. However, for common DCs, <b>GetDC</b> assigns default attributes to the DC each time it is retrieved. For example, the default font is System, which is a bitmap font. Because of this, the handle to a common DC returned by <b>GetDC</b> does not tell you what font, color, or brush was used when the window was drawn. To determine the font, call <a href="/windows/desktop/api/wingdi/nf-wingdi-gettextfacea">GetTextFace</a>.
