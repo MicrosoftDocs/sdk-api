@@ -50,7 +50,7 @@ api_name:
 
 ## -description
 
-Sets thevtype of underlining for the characters in a range.
+Sets the type of underlining for the characters in a range.
 
 ## -parameters
 
