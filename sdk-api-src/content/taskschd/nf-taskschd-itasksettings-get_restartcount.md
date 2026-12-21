@@ -60,6 +60,8 @@ This property is read/write.
 
 ## -remarks
 
+With RestartCount and RestartInterval set, the Task Scheduler attempts to restart a task that fails to start: if one of its start conditions isn't met, or if one of its actions can't be started. A nonzero exit code from an action's process doesn't by itself cause a restart.
+
 When reading or writing XML for a task, this setting is specified in the <a href="/windows/desktop/TaskSchd/taskschedulerschema-count-restarttype-element">Count</a> element of the Task Scheduler schema.
 
 ## -see-also
