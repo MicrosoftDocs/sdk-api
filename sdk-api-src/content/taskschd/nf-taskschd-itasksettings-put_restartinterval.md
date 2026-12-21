@@ -1,7 +1,7 @@
 ---
 UID: NF:taskschd.ITaskSettings.put_RestartInterval
 title: ITaskSettings::put_RestartInterval (taskschd.h)
-description: Gets or sets a value that specifies how long the Task Scheduler will attempt to restart the task. (Put)
+description: Gets or sets a value that specifies how long the Task Scheduler waits between attempts to restart the task. (Put)
 helpviewer_keywords: ["ITaskSettings interface [Task Scheduler]","RestartInterval property","ITaskSettings.RestartInterval","ITaskSettings.put_RestartInterval","ITaskSettings::RestartInterval","ITaskSettings::get_RestartInterval","ITaskSettings::put_RestartInterval","RestartInterval property [Task Scheduler]","RestartInterval property [Task Scheduler]","ITaskSettings interface","put_RestartInterval","taskschd.itasksettings_restartinterval","taskschd/ITaskSettings::RestartInterval","taskschd/ITaskSettings::get_RestartInterval","taskschd/ITaskSettings::put_RestartInterval"]
 old-location: taskschd\itasksettings_restartinterval.htm
 tech.root: taskschd
@@ -52,13 +52,15 @@ api_name:
 
 ## -description
 
-Gets or sets a value that specifies how long the Task Scheduler will attempt to restart the task.
+Gets or sets a value that specifies how long the Task Scheduler waits between attempts to restart the task.
 
 This property is read/write.
 
 ## -parameters
 
 ## -remarks
+
+With RestartCount and RestartInterval set, the Task Scheduler attempts to restart a task that fails to start: if one of its start conditions isn't met, or if one of its actions can't be started. A nonzero exit code from an action's process doesn't by itself cause a restart.
 
 When reading or writing XML for a task, this setting is specified in the <a href="/windows/desktop/TaskSchd/taskschedulerschema-interval-restarttype-element">Interval</a> element of the Task Scheduler schema.
 
