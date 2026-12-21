@@ -201,7 +201,7 @@ Use a password for logging on the user. The password must be supplied at registr
 </dl>
 </td>
 <td width="60%">
-Use an existing interactive token to run a task. The user must log on using a service for user (S4U) logon. When an S4U logon is used, no password is stored by the system and there is no access to either the network or  to encrypted files.
+The service will log the user on using Service For User (S4U), and the task will run in a non-interactive desktop. When an S4U logon is used, no password is stored by the system and there is no access to either the network or  to encrypted files.
 
 </td>
 </tr>
