@@ -57,6 +57,17 @@ This property is read-only.
 
 ## -parameters
 
+## -remarks
+
+For a task with one action that runs a program, this property is the exit code of that program's process, once the process exits on its own. Exit codes of the processes that it starts aren't recorded. The Task Scheduler also records its own values here, for example:
+
+- <b>SCHED_S_TASK_HAS_NOT_RUN</b> (0x00041303) before the task's first run.
+- <b>SCHED_S_TASK_RUNNING</b> (0x00041301) while the task runs.
+- <b>SCHED_S_TASK_TERMINATED</b> (0x00041306) after the task was ended while it ran, such as with `schtasks /end`.
+- An HRESULT if the action couldn't be started, such as 0x80070002 when the program isn't found.
+
+A program can also exit with one of these values, so use the <a href="/windows/desktop/api/taskschd/nf-taskschd-iregisteredtask-get_state">State</a> property to tell whether the task is running. For more about these values, see <a href="/windows/desktop/TaskSchd/task-scheduler-error-and-success-constants">Task Scheduler Error and Success Constants</a>.
+
 ## -see-also
 
 <a href="/windows/desktop/api/taskschd/nn-taskschd-iregisteredtask">IRegisteredTask</a>
