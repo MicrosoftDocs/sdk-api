@@ -61,6 +61,8 @@ This property is read/write.
 
 ## -remarks
 
+When `schtasks /end` stops a task that runs a program, the <a href="/windows/desktop/winmsg/wm-close">WM_CLOSE</a> notification goes to the top-level windows of the program's process. If that process doesn't exit shortly afterward, the service terminates it, if this property is set to true. The service doesn't end other processes itself, so processes that the program started can keep running after the task ends. If the program's console window closes as a result, Windows sends <a href="/windows/console/handlerroutine">CTRL_CLOSE_EVENT</a> to every process attached to that console.
+
 When reading or writing XML for a task, this setting is specified in the <a href="/windows/desktop/TaskSchd/taskschedulerschema-allowhardterminate-settingstype-element">AllowHardTerminate</a> element of the Task Scheduler schema.
 
 ## -see-also
