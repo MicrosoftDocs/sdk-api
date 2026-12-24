@@ -185,6 +185,17 @@ Reserved; do not use.
 
 </td>
 </tr>
+
+<tr>
+<td width="40%"><a id="DCX_VALIDATE"></a><a id="dcx_validate"></a><dl>
+<dt><b>0x10000</b></dt>
+</dl>
+</td>
+<td width="60%">
+TBA
+
+</td>
+</tr>
 </table>
 
 ## -returns
