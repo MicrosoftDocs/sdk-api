@@ -185,15 +185,14 @@ Reserved; do not use.
 
 </td>
 </tr>
-
 <tr>
-<td width="40%"><a id="DCX_VALIDATE"></a><a id="dcx_validate"></a><dl>
-<dt><b>0x10000</b></dt>
+<td width="40%"><a id="DCX_USESTYLE"></a><a id="dcx_usestyle"></a><dl>
+<dt><b>DCX_USESTYLE</b></dt>
+<dt>0x00010000</dt>
 </dl>
 </td>
 <td width="60%">
-TBA
-
+Undocumented. Developers report that GetDCEx may return NULL without this flag when called while processing WM_NCPAINT.
 </td>
 </tr>
 </table>
