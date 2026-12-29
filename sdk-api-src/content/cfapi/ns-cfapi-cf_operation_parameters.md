@@ -55,6 +55,8 @@ Detailed parameters of an operation on a placeholder file or folder. The data pr
 
 ### -field ParamSize
 
+The size, in bytes, of the **CF_OPERATION_PARAMETERS** structure up to and including the active union member. Use the **CF_SIZE_OF_OP_PARAM** macro (for example, `CF_SIZE_OF_OP_PARAM(TransferData)`) to compute this value. Do not pass `sizeof(CF_OPERATION_PARAMETERS)` for smaller union members (such as **TransferData**, **AckData**, or **AckDehydrate**); doing so causes [CfExecute](nf-cfapi-cfexecute.md) to fail with `HRESULT_FROM_WIN32(ERROR_CLOUD_FILE_INVALID_REQUEST)` (`0x8007017C`).
+
 ### -field DUMMYUNIONNAME
 
 ### -field DUMMYUNIONNAME.TransferData
@@ -78,7 +80,7 @@ Upon operation completion:
 
 - If the sync provider does not specify **VALIDATION_REQUIRED** at the sync root registration time.
 
-In the successful transfer case, any pending user IO requests n the placeholder file that have received all needed bytes as a result of the transfer will be completed; otherwise the incomplete user IO requests will be updated to reflect the latest hydration state. In a failed transfer case, any pending user IO requests on the placeholder file that overlap with the range as described by the offset and length will be failed with *OpParams.TransferData.CompletionStatus*.
+In the successful transfer case, any pending user IO requests on the placeholder file that have received all needed bytes as a result of the transfer will be completed; otherwise the incomplete user IO requests will be updated to reflect the latest hydration state. In a failed transfer case, any pending user IO requests on the placeholder file that overlap with the range as described by the offset and length will be failed with *OpParams.TransferData.CompletionStatus*.
 
 If the sync provider specifies **VALIDATION_REQUIRED** at the sync root registration time then no more processing will be done by the platform until the data in the range is acknowledged positively by the sync provider via an **ACK_DATA** operation.
 
@@ -108,7 +110,7 @@ A sync provider performs a **RETRIEVE_DATA** operation as part of the placeholde
 
 This API is only applicable for sync providers that support a hydration policy that is less than **ALWAYS_FULL**. Otherwise, the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
 
-The sync provider is required to specify the hydration policy modifier **VALIDATE_REQUIRED** at the sync root registration time in order to perform this operation. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
+The sync provider is required to specify the hydration policy modifier **CF_HYDRATION_POLICY_MODIFIER_VALIDATION_REQUIRED** at the sync root registration time in order to perform this operation. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
 
 The sync provider is required to have **READ_DATA** or **WRITE_DAC** access to the file on which the **RETRIEVE_DATA** operation is to be performed. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_ACCESS_DENIED**.
 
@@ -147,7 +149,7 @@ A sync provider performs an **ACK_DATA** operation as part of the placeholder hy
 
 This API is only applicable for sync providers that support a hydration policy that is less than **ALWAYS_FULL**. Otherwise, the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
 
-The sync provider is required to specify the hydration policy modifier **VALIDATE_REQUIRED** at the sync root registration time to perform this operation. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
+The sync provider is required to specify the hydration policy modifier **CF_HYDRATION_POLICY_MODIFIER_VALIDATION_REQUIRED** at the sync root registration time to perform this operation. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_NOT_SUPPORTED**.
 
 The sync provider is required to have **READ_DATA** or **WRITE_DAC** access to the file on which the **ACK_DATA** operation is to be performed. Otherwise the operation will be failed with **STATUS_CLOUD_FILE_ACCESS_DENIED**.
 
